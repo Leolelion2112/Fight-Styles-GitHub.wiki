@@ -1,3 +1,5 @@
+# Hey there!
+
 Welcome to the Fight Styles Minecraft mod wiki!
 Here, you will find info about weapons, items, and advancements in the game.
 
