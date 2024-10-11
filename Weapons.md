@@ -15,6 +15,4 @@ The Iron Heavy Sword is the second weapon of the game.
 
 Here's an image of it:
 
-![ironheavysword](https://github.com/user-attachments/assets/e59ee985-9a02-4a53-8681-598e871a6f67)
-
-
+![ironheavysword](https://github.com/user-attachments/assets/5f0700ef-14f9-4a81-b89f-c61f8a3360df)
