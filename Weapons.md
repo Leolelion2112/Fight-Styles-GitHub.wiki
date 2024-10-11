@@ -5,7 +5,7 @@ These are the weapons currently in game:
 The Iron Light Sword, also called Iron Clash Sword (before release) is the first weapon in the mod.
 This is an image of the weapon:
 
-![download](https://github.com/Leolelion2112/Fight-Styles-GitHub/assets/127675104/9100f340-3f5f-4a67-8c5a-973a09a89821)
+![ironclashsword](https://github.com/user-attachments/assets/b91bf797-86b4-494d-a6c7-766551b95e12)
 
 It may seem blurry, because it is on 16x16 pixels.
 
@@ -15,4 +15,4 @@ The Iron Heavy Sword is the second weapon of the game.
 
 Here's an image of it:
 
-![ironheavysword](https://github.com/user-attachments/assets/5f0700ef-14f9-4a81-b89f-c61f8a3360df)
+![ironheavysword](https://github.com/user-attachments/assets/72b52a42-ccea-48a6-8679-9217a01b38b8)
