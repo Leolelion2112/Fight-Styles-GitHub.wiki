@@ -23,7 +23,7 @@ Here's an image of it:
 
 ![ironheavyaxe2](https://github.com/user-attachments/assets/ff5b9806-81fd-4f01-9673-8032065e4271)
 
-# Bloopers
+### Bloopers
 
 1. The Iron Heavy Axe before release was actually pretty fast, for a Heavy Axe.
 2. When the texture was made, the texture was on the other side and confusing.
