@@ -7,8 +7,6 @@ This is an image of the weapon:
 
 ![ironclashsword](https://github.com/user-attachments/assets/b91bf797-86b4-494d-a6c7-766551b95e12)
 
-It may seem blurry, because it is on 16x16 pixels.
-
 ## Iron Heavy Sword
 
 The Iron Heavy Sword is the second weapon of the game.
