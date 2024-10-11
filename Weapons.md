@@ -28,4 +28,29 @@ Here's an image of it:
 1. The Iron Heavy Axe before release was actually pretty fast, for a Heavy Axe.
 2. When the texture was made, the texture was on the other side and confusing.
 
+## Wooden Light Sword
+
+The Wooden Light Sword is the easiest weapon to make in Fight Styles. It was made in 1.1.5.
+
+Here's the image of it:
+
+![lightwoodensword](https://github.com/user-attachments/assets/dbb45a7d-8702-4217-ab7d-5e46b9077cdc)
+
+### Bloopers and Ideas
+Blooper: The craft and the materials for the Sword were actually added in 1.2.
+Idea: The Burnt Wooden Light Sword was the Sword's burnt version giving fire resistance and the Burnt variant currently has the longest name of all.
+
+## Burnt Wooden Light Sword
+
+The Burnt Sword (shortened cuz too long) is a sword released in 1.2. It can be made from its "brother", the Wooden Light Sword, by burning it on a Campfire.
+
+Here's an image of the Sword:
+
+![burntwoodensword](https://github.com/user-attachments/assets/f5503589-f05b-41f5-a8ec-a77d786c50c2)
+
+### Bloopers
+1. The texture is actually named Burnt Wooden Sword.
+2. If you look at it in the image, you can clearly see that the sword is not fully in the texture.
+
+
 
