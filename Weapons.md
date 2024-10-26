@@ -23,7 +23,7 @@ Here's an image of it:
 
 ![ironheavyaxe2](https://github.com/user-attachments/assets/ff5b9806-81fd-4f01-9673-8032065e4271)
 
-### Bloopers
+### Fun Facts
 
 1. The Iron Heavy Axe before release was actually pretty fast, for a Heavy Axe.
 2. When the texture was made, the texture was on the other side and confusing.
@@ -36,9 +36,9 @@ Here's the image of it:
 
 ![lightwoodensword](https://github.com/user-attachments/assets/dbb45a7d-8702-4217-ab7d-5e46b9077cdc)
 
-### Bloopers and Ideas
-Blooper: The craft and the materials for the Sword were actually added in 1.2.
-Idea: The Burnt Wooden Light Sword was the Sword's burnt version giving fire resistance and the Burnt variant currently has the longest name of all.
+### Fun Facts
+1. The craft and the materials for the Sword were actually added in 1.2.
+2. The Burnt Wooden Light Sword was the Sword's burnt version giving fire resistance and the Burnt variant currently has the longest name of all.
 
 ## Burnt Wooden Light Sword
 
@@ -48,9 +48,19 @@ Here's an image of the Sword:
 
 ![burntwoodensword](https://github.com/user-attachments/assets/f5503589-f05b-41f5-a8ec-a77d786c50c2)
 
-### Bloopers
+### Fun Facts
 1. The texture is actually named Burnt Wooden Sword.
 2. If you look at it in the image, you can clearly see that the sword is not fully in the texture.
 
+## Fire Sword
 
+The Fire Sword is a hard to make, "fire aspect" sword but easier to make than than a Fire Aspect book.
+
+![firesword](https://github.com/user-attachments/assets/49acac4b-7fbd-47be-89b9-151c0511154f)
+
+### Fun Facts
+1. The craft for the weapon will be released on 1.5 since we didn't pay attention to that.
+2. The Fire Orb to make it had no use but to make a supercharged one, making you explode.
+
+## Supercharged Fire Sword
 
