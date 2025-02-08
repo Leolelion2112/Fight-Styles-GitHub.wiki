@@ -38,11 +38,11 @@ Here's the image of it:
 
 ### Fun Facts
 1. The craft and the materials for the Sword were actually added in 1.2.
-2. The Burnt Wooden Light Sword was the Sword's burnt version giving fire resistance and the Burnt variant currently has the longest name of all.
+2. The Burnt Wooden Light Sword is the Sword's burnt version giving fire resistance and it has the longest name of all the weapons in this mod.
 
 ## Burnt Wooden Light Sword
 
-The Burnt Sword (shortened cuz too long) is a sword released in 1.2. It can be made from its "brother", the Wooden Light Sword, by burning it on a Campfire.
+The Burnt Sword (shortened cuz too long) is a sword released in 1.2. It can be made from the Wooden Light Sword, by burning it on a Campfire.
 
 Here's an image of the Sword:
 
@@ -60,7 +60,7 @@ The Fire Sword is a hard to make, "fire aspect" sword but easier to make than th
 
 ### Fun Facts
 1. The craft for the weapon will be released on 1.5 since we didn't pay attention to that.
-2. The Fire Orb to make it had no use but to make a supercharged one, making you explode.
+2. The Fire Orb, one of it's ingredients, has no use but to make a supercharged one, that one making you explode.
 
 ## Supercharged Fire Sword
 
