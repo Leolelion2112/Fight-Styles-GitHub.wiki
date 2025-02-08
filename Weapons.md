@@ -59,7 +59,7 @@ The Fire Sword is a hard to make, "fire aspect" sword but easier to make than th
 ![firesword](https://github.com/user-attachments/assets/49acac4b-7fbd-47be-89b9-151c0511154f)
 
 ### Fun Facts
-1. The craft for the weapon got released in 1.5. That's late!
+1. The craft for the weapon got released in 1.5. That's late, comparing to the version of where it got released (in 1.3)!
 2. The Fire Orb, one of it's ingredients, has no use but to make a supercharged one, that one making you explode.
 
 ## Supercharged Fire Sword
